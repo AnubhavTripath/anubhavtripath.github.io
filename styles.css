@@ -455,6 +455,62 @@ h3 {
   font-size: 15px;
 }
 
+.project-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+}
+
+.project-title-row h3 {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 32px);
+  letter-spacing: -0.04em;
+}
+
+.project-site-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+  color: var(--accent);
+}
+
+.project-site-link svg {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+}
+
+.project-site-label {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.project-site-domain {
+  display: block;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.project-site-link:hover .project-site-domain {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.project-site-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 6px;
+  border-radius: 2px;
+}
+
 .project-card ul {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
